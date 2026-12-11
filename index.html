@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Theater Show View Support</title>
+  <meta name="description" content="Help and support for Theater Show View: live cues and Stage Crew notes from QLab, ETC Eos and TheatreMix.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <div>
+      <h1>Theater Show View</h1>
+      <p class="lead">Live cues and Stage Crew notes from QLab, ETC Eos and TheatreMix, on iPad, iPhone, Android, Mac and Windows.</p>
+    </div>
+  </header>
+  <nav><a href="./">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+
+  <div class="card">
+    <h2>How it fits together</h2>
+    <p>One Mac or Windows PC on the show network runs Theater Show View as a <strong>server</strong>. It talks to QLab and the lighting console once, and every iPad, iPhone and Android device connects to it. Crew devices never contact QLab or the console themselves.</p>
+  </div>
+
+  <div class="card">
+    <h2>Setting up the server (Mac or PC)</h2>
+    <ol>
+      <li>Open Theater Show View, choose <strong>Use this device on its own instead</strong>, and add your QLab machines and consoles (or press <strong>Scan for devices</strong>).</li>
+      <li>Open <strong>Settings</strong> and turn on <strong>Act as a Theater Show View server</strong>.</li>
+      <li>Set a <strong>view passcode</strong> for crew (watch only) and an <strong>edit passcode</strong> for stage managers and operators (notes and devices).</li>
+      <li>Settings shows the address apps should connect to. Apps connect on TCP port 47100, so allow that port through any firewall.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>Connecting an iPad, iPhone or Android device</h2>
+    <ol>
+      <li>Join the same network as the server (or a network routed to it).</li>
+      <li>Open Theater Show View and enter the server's address, a passcode and a name for the device, then tap <strong>Connect</strong>.</li>
+      <li>On iPad and iPhone, allow <strong>Local Network</strong> access when asked. If you said no, turn it on in Settings › Privacy &amp; Security › Local Network.</li>
+    </ol>
+    <p>The app reconnects by itself if the server restarts or the network drops.</p>
+  </div>
+
+  <div class="card">
+    <h2>Stage Crew notes</h2>
+    <ul>
+      <li>Tap ◇ next to a cue to attach a note. A note stays up from its cue until the next note's cue.</li>
+      <li>On QLab cues, a note can go up a set time into the cue (for example 1:23 into a song).</li>
+      <li>Mark a note <strong>before the GO</strong> to flag it <em>Get ready</em> while its cue is on standby.</li>
+      <li>Notes are stored on the server, so every device shows the same notes. On the server, <strong>Settings › Stage Crew notes › Save all notes…</strong> backs up every show's notes in one file.</li>
+      <li><strong>Stage view</strong> is a full-screen board crew can arrange for themselves. Press <strong>Arrange</strong> to move, resize, add and remove panels.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Tips</h2>
+    <ul>
+      <li>No show at hand? Tap <strong>Try the demo</strong> to see a simulated QLab workspace and Eos console running a short show with notes. Nothing goes over the network.</li>
+      <li>QLab needs no passcode: Theater Show View only reads from it.</li>
+      <li>TheatreMix sends cues to at most five programs, so connect crew devices through the server, which uses one for everyone.</li>
+      <li>Traffic between the server and the apps is not encrypted. Use it on show networks you control.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Questions and problems</h2>
+    <p>Email <a href="mailto:ericdannewitz@me.com">ericdannewitz@me.com</a>, or open an issue on GitHub: <a href="https://github.com/ericdano/showview-support/issues">github.com/ericdano/showview-support/issues</a>. Please mention your device and its OS version, and which equipment (QLab version, Eos console, TheatreMix) you're connecting to.</p>
+  </div>
+
+  <footer>
+    © 2026 Eric Dannewitz. Theater Show View is free software under the GNU General Public License v3 or later. QLab, ETC, Eos and TheatreMix are trademarks of their respective owners; Theater Show View is not made, endorsed or supported by them.
+  </footer>
+</main>
+</body>
+</html>
