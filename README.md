@@ -4,6 +4,8 @@ Support and privacy pages for Theater Show View, which shows live cues from QLab
 
 Questions and problems: open an issue here.
 
+If you find it useful, you can [buy me a coffee](https://buymeacoffee.com/ericdannewitz).
+
 ## Version history
 
 Versions of Theater Show View. The Mac, Windows, iPad, iPhone and Android apps share version numbers. Full notes for every release are on [GitHub](https://github.com/ericdano/Theater-Show-View/releases).
