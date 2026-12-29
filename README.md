@@ -1,6 +1,6 @@
 # Theater Show View support
 
-Support and privacy pages for <a href="https://github.com/ericdano/Theater-Show-View">Theater Show View for macOS/Windows</a> and <a href="https://apps.apple.com/us/app/theater-show-view/id6842812820">iOS</a>, which shows live cues from QLab, ETC Eos and TheatreMix, plus Deck Crew notes, on iPad, iPhone and Android: https://ericdano.github.io/Theater-Show-View-support/
+Support and privacy pages for <a href="https://github.com/ericdano/Theater-Show-View">Theater Show View for macOS/Windows</a> and <a href="https://apps.apple.com/us/app/theater-show-view/id6842812820">iOS</a>, which shows live cues from QLab, ETC EOS, TheatreMix, Camera feeds, and Script position plus Deck Crew notes: https://ericdano.github.io/Theater-Show-View-support/
 
 Questions and problems: open an issue here.
 
