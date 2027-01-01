@@ -4,6 +4,8 @@ Support and privacy pages for <a href="https://github.com/ericdano/Theater-Show-
 
 Questions and problems: open an issue here.
 
+The voice chat in Talk is based on [Mumble](https://www.mumble.info), the free, open-source voice chat software by The Mumble Developers, under Mumble's BSD 3-Clause licence. Theater Show View is not affiliated with or endorsed by the Mumble project.
+
 If you find it useful, you can [buy me a coffee](https://buymeacoffee.com/ericdannewitz).
 
 ## Version history
